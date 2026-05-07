@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ゆるおにぎりさん（日常スタンプ）| LINEスタンプ</title>
+  <meta name="description" content="毎日使いやすい、ゆるくてかわいいおにぎりさんのLINEスタンプ。あいさつやリアクションにぴったり♪ 全40種類 ¥120">
+  <meta property="og:title" content="ゆるおにぎりさん（日常スタンプ）| LINEスタンプ">
+  <meta property="og:description" content="毎日使いやすい、ゆるくてかわいいおにぎりさんのLINEスタンプ。あいさつやリアクションにぴったり♪">
+  <meta property="og:image" content="https://stickershop.line-scdn.net/stickershop/v1/product/33915906/LINEStorePC/main.png?v=1">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍙</text></svg>">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --primary:#4a7c59;
+      --primary-dark:#365a40;
+      --primary-soft:#eef5f0;
+      --accent:#f5e6c8;
+      --accent-warm:#e8c98e;
+      --sub-accent:#e8a0a0;
+      --text:#3a3226;
+      --muted:#7a7068;
+      --radius:16px;
+      --shadow:0 2px 16px rgba(58,50,38,.08);
+      --max-w:1100px;
+    }
+    html{scroll-behavior:smooth}
+    body{
+      font-family:"Hiragino Sans","Yu Gothic","Meiryo",system-ui,sans-serif;
+      color:var(--text);
+      background:radial-gradient(ellipse at 60% 0%,#faf8f4 0%,#f0ebe3 100%);
+      line-height:1.7;
+      -webkit-font-smoothing:antialiased;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+
+    /* ===== ナビゲーション ===== */
+    .nav{
+      position:fixed;top:0;left:0;right:0;z-index:100;
+      background:rgba(250,248,244,.72);
+      backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+      transition:box-shadow .3s;
+    }
+    .nav.scrolled{box-shadow:0 2px 20px rgba(58,50,38,.1)}
+    .nav-inner{
+      max-width:var(--max-w);margin:0 auto;
+      display:flex;align-items:center;justify-content:space-between;
+      padding:0 28px;height:64px;
+    }
+    .nav-logo{
+      display:flex;align-items:center;gap:8px;
+      font-weight:700;font-size:1.1rem;color:var(--primary);
+    }
+    .nav-logo-icon{
+      width:36px;height:36px;border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-warm));
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.3rem;
+    }
+    .nav-links{display:flex;gap:22px;list-style:none}
+    .nav-links a{
+      font-size:.92rem;color:var(--muted);font-weight:500;
+      transition:color .2s;
+    }
+    .nav-links a:hover{color:var(--primary)}
+    .nav-cta{
+      background:var(--primary);color:#fff;
+      padding:9px 22px;border-radius:10px;font-size:.9rem;font-weight:600;
+      transition:background .2s,transform .2s;border:none;cursor:pointer;
+      display:inline-block;
+    }
+    .nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px)}
+
+    /* ===== 共通 ===== */
+    .container{max-width:var(--max-w);margin:0 auto;padding:0 28px}
+    .section{padding:90px 0}
+    .section-label{
+      display:inline-block;
+      background:var(--accent);color:var(--primary-dark);
+      padding:6px 18px;border-radius:30px;font-size:.85rem;font-weight:600;
+      margin-bottom:16px;
+    }
+    .section-title{
+      font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:800;
+      line-height:1.35;margin-bottom:14px;
+    }
+    .section-sub{color:var(--muted);font-size:1rem;max-width:560px}
+
+    /* ===== フェードイン ===== */
+    .fade-in{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+    .fade-in.visible{opacity:1;transform:translateY(0)}
+
+    /* ===== ヒーロー ===== */
+    .hero{padding-top:140px;padding-bottom:80px}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .hero-badge{
+      display:inline-block;
+      background:var(--accent);color:var(--primary-dark);
+      padding:7px 20px;border-radius:30px;font-size:.88rem;font-weight:600;
+      margin-bottom:20px;
+    }
+    .hero-title{
+      font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800;
+      line-height:1.3;margin-bottom:18px;
+    }
+    .hero-title span{
+      background:linear-gradient(90deg,var(--primary),var(--primary-dark));
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+      background-clip:text;
+    }
+    .hero-desc{color:var(--muted);font-size:1.05rem;margin-bottom:30px;line-height:1.8}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+    .btn-line{
+      background:#06C755;color:#fff;
+      padding:14px 32px;border-radius:12px;font-size:1rem;font-weight:700;
+      transition:background .2s,transform .2s;border:none;cursor:pointer;
+      display:inline-flex;align-items:center;gap:8px;
+    }
+    .btn-line:hover{background:#05b34c;transform:translateY(-2px)}
+    .btn-outline{
+      background:transparent;color:var(--primary);
+      padding:14px 28px;border-radius:12px;font-size:1rem;font-weight:600;
+      border:2px solid var(--primary);cursor:pointer;
+      transition:background .2s,color .2s,transform .2s;
+    }
+    .btn-outline:hover{background:var(--primary);color:#fff;transform:translateY(-2px)}
+
+    .hero-visual{position:relative;display:flex;justify-content:center;align-items:center}
+    .hero-main-img{
+      width:320px;border-radius:24px;
+      box-shadow:0 12px 40px rgba(74,124,89,.15);
+    }
+    .hero-float{
+      position:absolute;border-radius:14px;
+      box-shadow:0 6px 24px rgba(58,50,38,.12);
+      background:#fff;padding:8px;
+      animation:float 3s ease-in-out infinite;
+    }
+    .hero-float img{width:80px;height:80px;object-fit:contain}
+    .hero-float:nth-child(2){top:10%;right:-10%;animation-delay:0s}
+    .hero-float:nth-child(3){bottom:15%;left:-5%;animation-delay:1s}
+    .hero-float:nth-child(4){top:55%;right:-15%;animation-delay:2s}
+    @keyframes float{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-10px)}
+    }
+
+    /* ===== 特徴セクション ===== */
+    .features{background:var(--primary-soft)}
+    .features-grid{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:28px;
+      margin-top:44px;
+    }
+    .feature-card{
+      background:#fff;border-radius:var(--radius);padding:36px 28px;
+      box-shadow:var(--shadow);text-align:center;
+      transition:transform .25s,box-shadow .25s;
+    }
+    .feature-card:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(58,50,38,.12)}
+    .feature-icon{
+      width:64px;height:64px;border-radius:16px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-warm));
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.7rem;margin:0 auto 18px;
+    }
+    .feature-card h3{font-size:1.1rem;margin-bottom:10px;font-weight:700}
+    .feature-card p{color:var(--muted);font-size:.93rem;line-height:1.7}
+
+    /* ===== スタンプ紹介 ===== */
+    .stickers-grid{
+      display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+      margin-top:40px;
+    }
+    .sticker-item{
+      background:#fff;border-radius:var(--radius);padding:16px;
+      box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;
+      transition:transform .2s,box-shadow .2s;aspect-ratio:1;
+    }
+    .sticker-item:hover{transform:scale(1.08);box-shadow:0 8px 28px rgba(58,50,38,.13)}
+    .sticker-item img{width:100%;height:100%;object-fit:contain}
+    .sticker-item img.error{display:none}
+    .stickers-more{
+      text-align:center;margin-top:32px;
+    }
+    .stickers-more a{
+      color:var(--primary);font-weight:600;font-size:1rem;
+      border-bottom:2px solid var(--accent-warm);
+      padding-bottom:2px;transition:color .2s;
+    }
+    .stickers-more a:hover{color:var(--primary-dark)}
+
+    /* ===== 購入セクション ===== */
+    .purchase{
+      background:linear-gradient(135deg,var(--primary),var(--primary-dark));
+      text-align:center;color:#fff;
+    }
+    .purchase .section-label{background:rgba(255,255,255,.18);color:#fff}
+    .purchase .section-title{color:#fff}
+    .purchase-price{
+      font-size:2.8rem;font-weight:800;margin:20px 0 8px;
+    }
+    .purchase-price small{font-size:1rem;font-weight:500;opacity:.8}
+    .purchase-note{opacity:.8;font-size:.95rem;margin-bottom:32px}
+    .btn-line-lg{
+      background:#06C755;color:#fff;
+      padding:18px 48px;border-radius:14px;font-size:1.15rem;font-weight:700;
+      border:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
+      transition:background .2s,transform .2s;
+      box-shadow:0 4px 20px rgba(6,199,85,.3);
+    }
+    .btn-line-lg:hover{background:#05b34c;transform:translateY(-2px)}
+
+    /* ===== FAQ ===== */
+    .faq-list{max-width:720px;margin:40px auto 0}
+    .faq-item{
+      background:#fff;border-radius:var(--radius);margin-bottom:14px;
+      box-shadow:var(--shadow);overflow:hidden;
+    }
+    .faq-q{
+      padding:20px 28px;display:flex;justify-content:space-between;align-items:center;
+      cursor:pointer;font-weight:600;font-size:1rem;
+      transition:background .2s;
+    }
+    .faq-q:hover,.faq-q:focus-visible{background:var(--primary-soft)}
+    .faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+    .faq-q-icon{
+      width:28px;height:28px;border-radius:50%;
+      background:var(--accent);color:var(--primary-dark);
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.2rem;font-weight:400;flex-shrink:0;
+      transition:transform .3s,background .3s;
+    }
+    .faq-item.open .faq-q-icon{transform:rotate(45deg);background:var(--sub-accent);color:#fff}
+    .faq-a{
+      display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease;
+    }
+    .faq-item.open .faq-a{grid-template-rows:1fr}
+    .faq-a-inner{overflow:hidden;padding:0 28px;color:var(--muted);font-size:.95rem;line-height:1.8}
+    .faq-item.open .faq-a-inner{padding-bottom:20px}
+
+    /* ===== フッター ===== */
+    .footer{
+      text-align:center;padding:40px 28px;
+      color:var(--muted);font-size:.85rem;
+    }
+    .footer-creator{margin-bottom:8px}
+    .footer-creator a{color:var(--primary);font-weight:600}
+
+    /* ===== レスポンシブ ===== */
+    @media(max-width:900px){
+      .nav-links{display:none}
+      .hero-grid{grid-template-columns:1fr;text-align:center}
+      .hero-actions{justify-content:center}
+      .hero-visual{margin-top:32px}
+      .hero-main-img{width:260px}
+      .hero-float:nth-child(2){right:5%}
+      .hero-float:nth-child(3){left:5%}
+      .hero-float:nth-child(4){right:0%}
+      .features-grid{grid-template-columns:1fr}
+      .stickers-grid{grid-template-columns:repeat(2,1fr)}
+      .section-sub{margin-left:auto;margin-right:auto}
+    }
+    @media(max-width:520px){
+      .nav-inner{padding:0 16px;height:56px}
+      .container{padding:0 16px}
+      .section{padding:60px 0}
+      .hero{padding-top:110px;padding-bottom:50px}
+      .hero-main-img{width:200px}
+      .hero-float img{width:56px;height:56px}
+      .hero-float{padding:6px}
+      .btn-line,.btn-outline{padding:12px 22px;font-size:.93rem}
+      .purchase-price{font-size:2.2rem}
+      .btn-line-lg{padding:15px 36px;font-size:1.05rem}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ナビゲーション -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">🍙</div>
+        ゆるおにぎりさん
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">特徴</a></li>
+        <li><a href="#stickers">スタンプ一覧</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="https://store.line.me/stickershop/product/33915906/ja" target="_blank" rel="noopener" class="nav-cta">購入する</a>
+    </div>
+  </nav>
+
+  <!-- ヒーロー -->
+  <section class="hero container">
+    <div class="hero-grid">
+      <div class="fade-in">
+        <div class="hero-badge">🍙 毎日使える LINEスタンプ</div>
+        <h1 class="hero-title"><span>ゆるおにぎりさん</span><br>（日常スタンプ）</h1>
+        <p class="hero-desc">毎日使いやすい、ゆるくてかわいいおにぎりさんのスタンプです。<br>あいさつやリアクションにぴったり♪ 全40種類で日常会話を楽しく彩ります。</p>
+        <div class="hero-actions">
+          <a href="https://store.line.me/stickershop/product/33915906/ja" target="_blank" rel="noopener" class="btn-line">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.271.173-.508.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"></path></svg>
+            LINE STOREで購入する
+          </a>
+          <a href="#stickers" class="btn-outline">スタンプを見る ↓</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in">
+        <img src="https://stickershop.line-scdn.net/stickershop/v1/product/33915906/LINEStorePC/main.png?v=1" alt="ゆるおにぎりさん メイン画像" class="hero-main-img">
+        <div class="hero-float">
+          <img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210753/iPhone/sticker@2x.png" alt="スタンプ1">
+        </div>
+        <div class="hero-float">
+          <img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210756/iPhone/sticker@2x.png" alt="スタンプ4">
+        </div>
+        <div class="hero-float">
+          <img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210760/iPhone/sticker@2x.png" alt="スタンプ8">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特徴 -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="fade-in">
+        <span class="section-label">✨ 特徴</span>
+        <h2 class="section-title">ゆるおにぎりさんが選ばれる理由</h2>
+        <p class="section-sub">毎日のトークをもっと楽しく、もっとかわいく。</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-in">
+          <div class="feature-icon">💬</div>
+          <h3>毎日の会話に便利</h3>
+          <p>「おはよう」「ありがとう」「了解！」など、あいさつからリアクションまで日常で使えるスタンプが揃っています。</p>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-icon">🎨</div>
+          <h3>ゆるかわデザイン</h3>
+          <p>やさしいタッチのおにぎりキャラクターが、どんなトークにも自然になじみます。年齢・性別問わず使いやすいデザイン。</p>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-icon">📦</div>
+          <h3>40種類の豊富なバリエーション</h3>
+          <p>喜怒哀楽からあいづちまで、日常会話を幅広くカバー。これ1セットで毎日のトークが楽しくなります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- スタンプ一覧 -->
+  <section class="section" id="stickers">
+    <div class="container">
+      <div class="fade-in" style="text-align:center">
+        <span class="section-label">🍙 スタンプ一覧</span>
+        <h2 class="section-title">ラインナップをチェック</h2>
+        <p class="section-sub" style="margin-left:auto;margin-right:auto">全40種類の中から代表的なスタンプをご紹介します。</p>
+      </div>
+      <div class="stickers-grid">
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210753/iPhone/sticker@2x.png" alt="スタンプ1" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210754/iPhone/sticker@2x.png" alt="スタンプ2" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210755/iPhone/sticker@2x.png" alt="スタンプ3" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210756/iPhone/sticker@2x.png" alt="スタンプ4" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210757/iPhone/sticker@2x.png" alt="スタンプ5" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210758/iPhone/sticker@2x.png" alt="スタンプ6" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210759/iPhone/sticker@2x.png" alt="スタンプ7" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210760/iPhone/sticker@2x.png" alt="スタンプ8" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210761/iPhone/sticker@2x.png" alt="スタンプ9" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210762/iPhone/sticker@2x.png" alt="スタンプ10" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210763/iPhone/sticker@2x.png" alt="スタンプ11" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210764/iPhone/sticker@2x.png" alt="スタンプ12" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210765/iPhone/sticker@2x.png" alt="スタンプ13" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210766/iPhone/sticker@2x.png" alt="スタンプ14" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210767/iPhone/sticker@2x.png" alt="スタンプ15" loading="lazy"></div>
+        <div class="sticker-item fade-in"><img src="https://stickershop.line-scdn.net/stickershop/v1/sticker/841210768/iPhone/sticker@2x.png" alt="スタンプ16" loading="lazy"></div>
+      </div>
+      <div class="stickers-more fade-in">
+        <a href="https://store.line.me/stickershop/product/33915906/ja" target="_blank" rel="noopener">LINE STOREですべて見る →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 購入 -->
+  <section class="section purchase" id="purchase">
+    <div class="container fade-in">
+      <span class="section-label">🛒 購入</span>
+      <h2 class="section-title">今すぐゲットしよう</h2>
+      <div class="purchase-price">¥120 <small>(税込)</small></div>
+      <p class="purchase-note">LINE STOREからかんたんに購入できます</p>
+      <a href="https://store.line.me/stickershop/product/33915906/ja" target="_blank" rel="noopener" class="btn-line-lg">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.271.173-.508.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"></path></svg>
+        LINE STOREで購入する
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="fade-in" style="text-align:center">
+        <span class="section-label">❓ FAQ</span>
+        <h2 class="section-title">よくある質問</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item fade-in">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a-1">
+            <span>どんな場面で使えますか？</span>
+            <div class="faq-q-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a" id="faq-a-1" role="region">
+            <div class="faq-a-inner">「おはよう」「おやすみ」などのあいさつから、「ありがとう」「了解！」といったリアクションまで、日常のあらゆる場面で使えます。友だちや家族とのトークにぴったりです。</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a-2">
+            <span>スタンプは何種類ありますか？</span>
+            <div class="faq-q-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a" id="faq-a-2" role="region">
+            <div class="faq-a-inner">全40種類のスタンプが入っています。あいさつ、感情表現、あいづちなど、幅広いシーンをカバーしています。</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a-3">
+            <span>どうやって購入できますか？</span>
+            <div class="faq-q-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a" id="faq-a-3" role="region">
+            <div class="faq-a-inner">LINE STOREから¥120で購入できます。このページの「LINE STOREで購入する」ボタンをタップすると、直接購入ページに移動します。また、LINEアプリ内のスタンプショップで「ゆるおにぎりさん」と検索しても見つけられます。</div>
+          </div>
+        </div>
+        <div class="faq-item fade-in">
+          <div class="faq-q" role="button" tabindex="0" aria-expanded="false" aria-controls="faq-a-4">
+            <span>対応している端末は？</span>
+            <div class="faq-q-icon" aria-hidden="true">+</div>
+          </div>
+          <div class="faq-a" id="faq-a-4" role="region">
+            <div class="faq-a-inner">iOS版・Android版のLINEアプリ（バージョン9.12.0以上）でご利用いただけます。PC版LINEでもお使いいただけます。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <p class="footer-creator">クリエイター: <a href="https://store.line.me/stickershop/product/33915906/ja" target="_blank" rel="noopener">minami</a></p>
+    <p>&copy; 2026 ゆるおにぎりさん All rights reserved.</p>
+  </footer>
+
+  <script>
+    // スクロールアニメーション（Intersection Observer）
+    const observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.fade-in').forEach(function(el) {
+      observer.observe(el);
+    });
+
+    // ナビスクロール効果
+    var nav = document.getElementById('nav');
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 20) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+
+    // FAQアコーディオン
+    document.querySelectorAll('.faq-q').forEach(function(q) {
+      function toggleFaq() {
+        var item = q.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+
+        // 他のアイテムを閉じる（排他制御）
+        document.querySelectorAll('.faq-item.open').forEach(function(openItem) {
+          if (openItem !== item) {
+            openItem.classList.remove('open');
+            openItem.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        if (isOpen) {
+          item.classList.remove('open');
+          q.setAttribute('aria-expanded', 'false');
+        } else {
+          item.classList.add('open');
+          q.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      q.addEventListener('click', toggleFaq);
+      q.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleFaq();
+        }
+      });
+    });
+
+    // 画像読み込みエラー時のフォールバック
+    document.querySelectorAll('.sticker-item img, .hero-float img').forEach(function(img) {
+      img.addEventListener('error', function() {
+        this.classList.add('error');
+      });
+    });
+  </script>
+</body>
+</html>
